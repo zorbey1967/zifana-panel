@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>E-posta doğrulandı · Zifana</title>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f5f7f4;color:#112f2c;font:17px/1.6 system-ui,-apple-system,sans-serif}
+  main{max-width:420px;margin:24px;padding:32px 28px;background:#fff;border-radius:20px;box-shadow:0 8px 30px rgba(17,47,44,.08);text-align:center}
+  .mark{width:64px;height:64px;margin:0 auto 16px;border-radius:50%;background:#0f7465;color:#fff;display:grid;place-items:center;font-size:34px}
+  h1{font-size:24px;line-height:1.25;margin:0 0 12px}
+  p{margin:0 0 12px;color:#355450}
+  small{display:block;margin-top:20px;color:#6b817c}
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">✓</div>
+  <h1>E-posta adresin doğrulandı</h1>
+  <p>Zifana uygulamasına dön ve e-posta adresin ile şifrenle giriş yap.</p>
+  <p>Bu sayfayı kapatabilirsin.</p>
+</main>
+<script>
+  // The confirmation link can carry one-time auth data in the address. Remove it so it
+  // does not stay in history or get copied; this page never reads or stores it.
+  if (location.search || location.hash) history.replaceState(null, '', location.pathname);
+</script>
+</body>
+</html>
