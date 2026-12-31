@@ -1,5 +1,6 @@
-# Zifana satıcı paneli
+# Zifana satıcı ve yönetici paneli
 
-Bu depo yalnız yayınlanmış satıcı paneli sayfalarını içerir. Kaynak kod ayrı ve özel depodadır.
+Bu depo yalnız yayınlanmış panel sayfalarını içerir. Kaynak kod ayrı ve özel depodadır.
 
-Adres: https://zorbey1967.github.io/zifana-panel/
+- Satıcı paneli: https://zorbey1967.github.io/zifana-panel/
+- Yönetici paneli: https://zorbey1967.github.io/zifana-panel/admin.html (yalnız yetkili yönetici hesapları giriş yapabilir; yetki sunucuda denetlenir)
